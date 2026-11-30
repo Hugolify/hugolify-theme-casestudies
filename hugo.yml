@@ -27,6 +27,7 @@ params:
           lucide: notebook
           material_icons: web_stories
           material_symbols: web_stories
+        path: "{{year}}/{{slug}}"
 
   # Image
   casestudies:
